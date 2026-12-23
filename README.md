@@ -5,6 +5,7 @@
 **Course:** Web Development: HTML, CSS, and JavaScript  
 **Course Code:** RU-100-01-00002-V2  
 **Student Name:** Ashish Kumar  
+**ERP:** RU-26-02432
 **Program:** B.Tech Computer Science and Engineering (CSE Core) – Section A2  
 
 ## Repository Structure
